@@ -1,0 +1,5 @@
+{
+  "name": "Whispr",
+  "description": "An ephemeral gossip platform. Connect with a stranger or an AI confidant. All chats are strictly time-boxed to 7 minutes and permanently destroyed upon completion.",
+  "requestFramePermissions": []
+}
